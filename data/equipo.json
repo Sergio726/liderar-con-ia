@@ -1,0 +1,22 @@
+{
+  "_nota": "Fuente de verdad del equipo para scripts y n8n. Sin datos de contacto: van en data/privado/ (fuera del repo). Borrá las entradas de ejemplo.",
+  "actualizado": "AAAA-MM-DD",
+  "lider": {
+    "id": "lider",
+    "nombre": "[Tu nombre]",
+    "rol": "[Tu rol]",
+    "zona_horaria": "America/Argentina/Buenos_Aires"
+  },
+  "integrantes": [
+    {
+      "id": "ejemplo-ana",
+      "nombre": "Ana Ejemplo",
+      "estado": "activo",
+      "ingreso": "2026-01-15",
+      "zona_horaria": "America/La_Paz",
+      "perfil": { "sistema": "DISC", "resumen": "Analítica (C/S)", "fecha_test": "2026-01-20" },
+      "roles_sugeridos": ["QA", "Documentación técnica"],
+      "notas_liderazgo": "Ponerle plazo al análisis. Pedirle una recomendación concreta."
+    }
+  ]
+}

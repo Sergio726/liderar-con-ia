@@ -1,0 +1,21 @@
+# Secretos: nunca se versionan
+.env
+.env.*
+!.env.example
+
+# Credenciales sueltas
+*.pem
+*.key
+credentials*.json
+service-account*.json
+.claude/settings.local.json
+
+# Datos personales o de clientes exportados (no van al repo)
+data/privado/
+*.export.csv
+
+# Build y sistema
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db

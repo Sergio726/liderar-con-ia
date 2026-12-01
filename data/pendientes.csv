@@ -1,0 +1,6 @@
+id,responsable,descripcion,origen,creado,vence,estado,bloquea
+P001,lider,Ejemplo: mandar el acceso de solo lectura al repo,reunion-2026-01-20,2026-01-20,2026-01-22,abierto,E001
+G001,lider,Compuerta: confidencialidad firmada,compuertas,2026-01-15,,abierto,trabajo-cliente
+G002,lider,Compuerta: accesos propios con rol limitado,compuertas,2026-01-15,,abierto,trabajo-cliente
+G003,lider,Compuerta: solo lectura hasta primera entrega cerrada,compuertas,2026-01-15,,abierto,trabajo-cliente
+G004,lider,Compuerta: revisión obligatoria antes de merge o deploy,compuertas,2026-01-15,,abierto,trabajo-cliente

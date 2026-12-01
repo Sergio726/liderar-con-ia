@@ -1,0 +1,2 @@
+id,persona,tarea,tipo,asignada,vence,estado,entregada,revisada_por,nota,link
+E001,ejemplo-ana,Reto técnico: formulario a planilla con avisos,tecnica,2026-01-20,2026-01-27,aprobada,2026-01-27,lider,Resolvió el caso del email inválido sin que se lo pidieran,
